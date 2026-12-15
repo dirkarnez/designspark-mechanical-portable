@@ -1,6 +1,6 @@
 designspark-mechanical-portable
 ===============================
-` /qn /norestart`
+`C:\Windows\System32\msiexec.exe /i "Installer.msi" /qn /norestart`
 ```
 Windows ® Installer. V 5.0.26100.5074 
 
